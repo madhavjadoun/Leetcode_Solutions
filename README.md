@@ -21,6 +21,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0441-arranging-coins](https://github.com/madhavjadoun/Leetcode_Solutions/tree/master/0441-arranging-coins) |
 | [0633-sum-of-square-numbers](https://github.com/madhavjadoun/Leetcode_Solutions/tree/master/0633-sum-of-square-numbers) |
+| [0970-powerful-integers](https://github.com/madhavjadoun/Leetcode_Solutions/tree/master/0970-powerful-integers) |
 | [1323-maximum-69-number](https://github.com/madhavjadoun/Leetcode_Solutions/tree/master/1323-maximum-69-number) |
 | [1352-product-of-the-last-k-numbers](https://github.com/madhavjadoun/Leetcode_Solutions/tree/master/1352-product-of-the-last-k-numbers) |
 | [1588-sum-of-all-odd-length-subarrays](https://github.com/madhavjadoun/Leetcode_Solutions/tree/master/1588-sum-of-all-odd-length-subarrays) |
@@ -49,6 +50,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0001-two-sum](https://github.com/madhavjadoun/Leetcode_Solutions/tree/master/0001-two-sum) |
 | [0961-n-repeated-element-in-size-2n-array](https://github.com/madhavjadoun/Leetcode_Solutions/tree/master/0961-n-repeated-element-in-size-2n-array) |
+| [0970-powerful-integers](https://github.com/madhavjadoun/Leetcode_Solutions/tree/master/0970-powerful-integers) |
 | [1002-find-common-characters](https://github.com/madhavjadoun/Leetcode_Solutions/tree/master/1002-find-common-characters) |
 | [2367-number-of-arithmetic-triplets](https://github.com/madhavjadoun/Leetcode_Solutions/tree/master/2367-number-of-arithmetic-triplets) |
 | [2729-check-if-the-number-is-fascinating](https://github.com/madhavjadoun/Leetcode_Solutions/tree/master/2729-check-if-the-number-is-fascinating) |
@@ -90,6 +92,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Enumeration
 |  |
 | ------- |
+| [0970-powerful-integers](https://github.com/madhavjadoun/Leetcode_Solutions/tree/master/0970-powerful-integers) |
 | [2367-number-of-arithmetic-triplets](https://github.com/madhavjadoun/Leetcode_Solutions/tree/master/2367-number-of-arithmetic-triplets) |
 | [2778-sum-of-squares-of-special-elements](https://github.com/madhavjadoun/Leetcode_Solutions/tree/master/2778-sum-of-squares-of-special-elements) |
 ## Binary Search
