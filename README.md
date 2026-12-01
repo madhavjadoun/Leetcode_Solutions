@@ -12,6 +12,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1352-product-of-the-last-k-numbers](https://github.com/madhavjadoun/Leetcode_Solutions/tree/master/1352-product-of-the-last-k-numbers) |
 | [1588-sum-of-all-odd-length-subarrays](https://github.com/madhavjadoun/Leetcode_Solutions/tree/master/1588-sum-of-all-odd-length-subarrays) |
 | [2367-number-of-arithmetic-triplets](https://github.com/madhavjadoun/Leetcode_Solutions/tree/master/2367-number-of-arithmetic-triplets) |
+| [2460-apply-operations-to-an-array](https://github.com/madhavjadoun/Leetcode_Solutions/tree/master/2460-apply-operations-to-an-array) |
 | [2567-minimum-score-by-changing-two-elements](https://github.com/madhavjadoun/Leetcode_Solutions/tree/master/2567-minimum-score-by-changing-two-elements) |
 | [2733-neither-minimum-nor-maximum](https://github.com/madhavjadoun/Leetcode_Solutions/tree/master/2733-neither-minimum-nor-maximum) |
 | [2778-sum-of-squares-of-special-elements](https://github.com/madhavjadoun/Leetcode_Solutions/tree/master/2778-sum-of-squares-of-special-elements) |
@@ -84,12 +85,14 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Simulation
 |  |
 | ------- |
+| [2460-apply-operations-to-an-array](https://github.com/madhavjadoun/Leetcode_Solutions/tree/master/2460-apply-operations-to-an-array) |
 | [3360-stone-removal-game](https://github.com/madhavjadoun/Leetcode_Solutions/tree/master/3360-stone-removal-game) |
 ## Two Pointers
 |  |
 | ------- |
 | [0633-sum-of-square-numbers](https://github.com/madhavjadoun/Leetcode_Solutions/tree/master/0633-sum-of-square-numbers) |
 | [2367-number-of-arithmetic-triplets](https://github.com/madhavjadoun/Leetcode_Solutions/tree/master/2367-number-of-arithmetic-triplets) |
+| [2460-apply-operations-to-an-array](https://github.com/madhavjadoun/Leetcode_Solutions/tree/master/2460-apply-operations-to-an-array) |
 ## Enumeration
 |  |
 | ------- |
