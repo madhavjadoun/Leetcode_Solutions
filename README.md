@@ -27,6 +27,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1352-product-of-the-last-k-numbers](https://github.com/madhavjadoun/Leetcode_Solutions/tree/master/1352-product-of-the-last-k-numbers) |
 | [1588-sum-of-all-odd-length-subarrays](https://github.com/madhavjadoun/Leetcode_Solutions/tree/master/1588-sum-of-all-odd-length-subarrays) |
 | [2729-check-if-the-number-is-fascinating](https://github.com/madhavjadoun/Leetcode_Solutions/tree/master/2729-check-if-the-number-is-fascinating) |
+| [2928-distribute-candies-among-children-i](https://github.com/madhavjadoun/Leetcode_Solutions/tree/master/2928-distribute-candies-among-children-i) |
 | [3360-stone-removal-game](https://github.com/madhavjadoun/Leetcode_Solutions/tree/master/3360-stone-removal-game) |
 | [3663-find-the-least-frequent-digit](https://github.com/madhavjadoun/Leetcode_Solutions/tree/master/3663-find-the-least-frequent-digit) |
 | [3908-valid-digit-number](https://github.com/madhavjadoun/Leetcode_Solutions/tree/master/3908-valid-digit-number) |
@@ -99,9 +100,14 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0970-powerful-integers](https://github.com/madhavjadoun/Leetcode_Solutions/tree/master/0970-powerful-integers) |
 | [2367-number-of-arithmetic-triplets](https://github.com/madhavjadoun/Leetcode_Solutions/tree/master/2367-number-of-arithmetic-triplets) |
 | [2778-sum-of-squares-of-special-elements](https://github.com/madhavjadoun/Leetcode_Solutions/tree/master/2778-sum-of-squares-of-special-elements) |
+| [2928-distribute-candies-among-children-i](https://github.com/madhavjadoun/Leetcode_Solutions/tree/master/2928-distribute-candies-among-children-i) |
 ## Binary Search
 |  |
 | ------- |
 | [0441-arranging-coins](https://github.com/madhavjadoun/Leetcode_Solutions/tree/master/0441-arranging-coins) |
 | [0633-sum-of-square-numbers](https://github.com/madhavjadoun/Leetcode_Solutions/tree/master/0633-sum-of-square-numbers) |
+## Combinatorics
+|  |
+| ------- |
+| [2928-distribute-candies-among-children-i](https://github.com/madhavjadoun/Leetcode_Solutions/tree/master/2928-distribute-candies-among-children-i) |
 <!---LeetCode Topics End-->
