@@ -20,6 +20,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Math
 |  |
 | ------- |
+| [0067-add-binary](https://github.com/madhavjadoun/Leetcode_Solutions/tree/master/0067-add-binary) |
 | [0441-arranging-coins](https://github.com/madhavjadoun/Leetcode_Solutions/tree/master/0441-arranging-coins) |
 | [0633-sum-of-square-numbers](https://github.com/madhavjadoun/Leetcode_Solutions/tree/master/0633-sum-of-square-numbers) |
 | [0970-powerful-integers](https://github.com/madhavjadoun/Leetcode_Solutions/tree/master/0970-powerful-integers) |
@@ -64,6 +65,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## String
 |  |
 | ------- |
+| [0067-add-binary](https://github.com/madhavjadoun/Leetcode_Solutions/tree/master/0067-add-binary) |
 | [1002-find-common-characters](https://github.com/madhavjadoun/Leetcode_Solutions/tree/master/1002-find-common-characters) |
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/madhavjadoun/Leetcode_Solutions/tree/master/2124-check-if-all-as-appears-before-all-bs) |
 | [2299-strong-password-checker-ii](https://github.com/madhavjadoun/Leetcode_Solutions/tree/master/2299-strong-password-checker-ii) |
@@ -86,6 +88,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Simulation
 |  |
 | ------- |
+| [0067-add-binary](https://github.com/madhavjadoun/Leetcode_Solutions/tree/master/0067-add-binary) |
 | [2460-apply-operations-to-an-array](https://github.com/madhavjadoun/Leetcode_Solutions/tree/master/2460-apply-operations-to-an-array) |
 | [3360-stone-removal-game](https://github.com/madhavjadoun/Leetcode_Solutions/tree/master/3360-stone-removal-game) |
 ## Two Pointers
@@ -110,4 +113,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [2928-distribute-candies-among-children-i](https://github.com/madhavjadoun/Leetcode_Solutions/tree/master/2928-distribute-candies-among-children-i) |
+## Bit Manipulation
+|  |
+| ------- |
+| [0067-add-binary](https://github.com/madhavjadoun/Leetcode_Solutions/tree/master/0067-add-binary) |
 <!---LeetCode Topics End-->
