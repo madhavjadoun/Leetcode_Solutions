@@ -42,12 +42,14 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [1323-maximum-69-number](https://github.com/madhavjadoun/Leetcode_Solutions/tree/master/1323-maximum-69-number) |
 | [2567-minimum-score-by-changing-two-elements](https://github.com/madhavjadoun/Leetcode_Solutions/tree/master/2567-minimum-score-by-changing-two-elements) |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/madhavjadoun/Leetcode_Solutions/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 ## Sorting
 |  |
 | ------- |
 | [0414-third-maximum-number](https://github.com/madhavjadoun/Leetcode_Solutions/tree/master/0414-third-maximum-number) |
 | [2567-minimum-score-by-changing-two-elements](https://github.com/madhavjadoun/Leetcode_Solutions/tree/master/2567-minimum-score-by-changing-two-elements) |
 | [2733-neither-minimum-nor-maximum](https://github.com/madhavjadoun/Leetcode_Solutions/tree/master/2733-neither-minimum-nor-maximum) |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/madhavjadoun/Leetcode_Solutions/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 ## Hash Table
 |  |
 | ------- |
@@ -57,6 +59,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1002-find-common-characters](https://github.com/madhavjadoun/Leetcode_Solutions/tree/master/1002-find-common-characters) |
 | [2367-number-of-arithmetic-triplets](https://github.com/madhavjadoun/Leetcode_Solutions/tree/master/2367-number-of-arithmetic-triplets) |
 | [2729-check-if-the-number-is-fascinating](https://github.com/madhavjadoun/Leetcode_Solutions/tree/master/2729-check-if-the-number-is-fascinating) |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/madhavjadoun/Leetcode_Solutions/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3663-find-the-least-frequent-digit](https://github.com/madhavjadoun/Leetcode_Solutions/tree/master/3663-find-the-least-frequent-digit) |
 ## Pigeonhole Principle
 |  |
@@ -69,6 +72,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1002-find-common-characters](https://github.com/madhavjadoun/Leetcode_Solutions/tree/master/1002-find-common-characters) |
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/madhavjadoun/Leetcode_Solutions/tree/master/2124-check-if-all-as-appears-before-all-bs) |
 | [2299-strong-password-checker-ii](https://github.com/madhavjadoun/Leetcode_Solutions/tree/master/2299-strong-password-checker-ii) |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/madhavjadoun/Leetcode_Solutions/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3884-first-matching-character-from-both-ends](https://github.com/madhavjadoun/Leetcode_Solutions/tree/master/3884-first-matching-character-from-both-ends) |
 ## Database
 |  |
@@ -77,6 +81,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Counting
 |  |
 | ------- |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/madhavjadoun/Leetcode_Solutions/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3663-find-the-least-frequent-digit](https://github.com/madhavjadoun/Leetcode_Solutions/tree/master/3663-find-the-least-frequent-digit) |
 ## Design
 |  |
