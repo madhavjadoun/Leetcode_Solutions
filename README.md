@@ -69,6 +69,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1002-find-common-characters](https://github.com/madhavjadoun/Leetcode_Solutions/tree/master/1002-find-common-characters) |
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/madhavjadoun/Leetcode_Solutions/tree/master/2124-check-if-all-as-appears-before-all-bs) |
 | [2299-strong-password-checker-ii](https://github.com/madhavjadoun/Leetcode_Solutions/tree/master/2299-strong-password-checker-ii) |
+| [3884-first-matching-character-from-both-ends](https://github.com/madhavjadoun/Leetcode_Solutions/tree/master/3884-first-matching-character-from-both-ends) |
 ## Database
 |  |
 | ------- |
@@ -97,6 +98,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0633-sum-of-square-numbers](https://github.com/madhavjadoun/Leetcode_Solutions/tree/master/0633-sum-of-square-numbers) |
 | [2367-number-of-arithmetic-triplets](https://github.com/madhavjadoun/Leetcode_Solutions/tree/master/2367-number-of-arithmetic-triplets) |
 | [2460-apply-operations-to-an-array](https://github.com/madhavjadoun/Leetcode_Solutions/tree/master/2460-apply-operations-to-an-array) |
+| [3884-first-matching-character-from-both-ends](https://github.com/madhavjadoun/Leetcode_Solutions/tree/master/3884-first-matching-character-from-both-ends) |
 ## Enumeration
 |  |
 | ------- |
