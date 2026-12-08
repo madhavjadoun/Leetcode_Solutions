@@ -24,6 +24,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Math
 |  |
 | ------- |
+| [0002-add-two-numbers](https://github.com/madhavjadoun/Leetcode_Solutions/tree/master/0002-add-two-numbers) |
 | [0067-add-binary](https://github.com/madhavjadoun/Leetcode_Solutions/tree/master/0067-add-binary) |
 | [0441-arranging-coins](https://github.com/madhavjadoun/Leetcode_Solutions/tree/master/0441-arranging-coins) |
 | [0633-sum-of-square-numbers](https://github.com/madhavjadoun/Leetcode_Solutions/tree/master/0633-sum-of-square-numbers) |
@@ -151,4 +152,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1952-three-divisors](https://github.com/madhavjadoun/Leetcode_Solutions/tree/master/1952-three-divisors) |
+## Linked List
+|  |
+| ------- |
+| [0002-add-two-numbers](https://github.com/madhavjadoun/Leetcode_Solutions/tree/master/0002-add-two-numbers) |
+## Recursion
+|  |
+| ------- |
+| [0002-add-two-numbers](https://github.com/madhavjadoun/Leetcode_Solutions/tree/master/0002-add-two-numbers) |
 <!---LeetCode Topics End-->
