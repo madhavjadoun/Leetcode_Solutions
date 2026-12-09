@@ -8,6 +8,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0414-third-maximum-number](https://github.com/madhavjadoun/Leetcode_Solutions/tree/master/0414-third-maximum-number) |
 | [0896-monotonic-array](https://github.com/madhavjadoun/Leetcode_Solutions/tree/master/0896-monotonic-array) |
 | [0961-n-repeated-element-in-size-2n-array](https://github.com/madhavjadoun/Leetcode_Solutions/tree/master/0961-n-repeated-element-in-size-2n-array) |
+| [0976-largest-perimeter-triangle](https://github.com/madhavjadoun/Leetcode_Solutions/tree/master/0976-largest-perimeter-triangle) |
 | [1002-find-common-characters](https://github.com/madhavjadoun/Leetcode_Solutions/tree/master/1002-find-common-characters) |
 | [1352-product-of-the-last-k-numbers](https://github.com/madhavjadoun/Leetcode_Solutions/tree/master/1352-product-of-the-last-k-numbers) |
 | [1534-count-good-triplets](https://github.com/madhavjadoun/Leetcode_Solutions/tree/master/1534-count-good-triplets) |
@@ -29,6 +30,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0441-arranging-coins](https://github.com/madhavjadoun/Leetcode_Solutions/tree/master/0441-arranging-coins) |
 | [0633-sum-of-square-numbers](https://github.com/madhavjadoun/Leetcode_Solutions/tree/master/0633-sum-of-square-numbers) |
 | [0970-powerful-integers](https://github.com/madhavjadoun/Leetcode_Solutions/tree/master/0970-powerful-integers) |
+| [0976-largest-perimeter-triangle](https://github.com/madhavjadoun/Leetcode_Solutions/tree/master/0976-largest-perimeter-triangle) |
 | [1323-maximum-69-number](https://github.com/madhavjadoun/Leetcode_Solutions/tree/master/1323-maximum-69-number) |
 | [1352-product-of-the-last-k-numbers](https://github.com/madhavjadoun/Leetcode_Solutions/tree/master/1352-product-of-the-last-k-numbers) |
 | [1588-sum-of-all-odd-length-subarrays](https://github.com/madhavjadoun/Leetcode_Solutions/tree/master/1588-sum-of-all-odd-length-subarrays) |
@@ -47,6 +49,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Greedy
 |  |
 | ------- |
+| [0976-largest-perimeter-triangle](https://github.com/madhavjadoun/Leetcode_Solutions/tree/master/0976-largest-perimeter-triangle) |
 | [1323-maximum-69-number](https://github.com/madhavjadoun/Leetcode_Solutions/tree/master/1323-maximum-69-number) |
 | [2567-minimum-score-by-changing-two-elements](https://github.com/madhavjadoun/Leetcode_Solutions/tree/master/2567-minimum-score-by-changing-two-elements) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/madhavjadoun/Leetcode_Solutions/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
@@ -54,6 +57,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0414-third-maximum-number](https://github.com/madhavjadoun/Leetcode_Solutions/tree/master/0414-third-maximum-number) |
+| [0976-largest-perimeter-triangle](https://github.com/madhavjadoun/Leetcode_Solutions/tree/master/0976-largest-perimeter-triangle) |
 | [2475-number-of-unequal-triplets-in-array](https://github.com/madhavjadoun/Leetcode_Solutions/tree/master/2475-number-of-unequal-triplets-in-array) |
 | [2567-minimum-score-by-changing-two-elements](https://github.com/madhavjadoun/Leetcode_Solutions/tree/master/2567-minimum-score-by-changing-two-elements) |
 | [2733-neither-minimum-nor-maximum](https://github.com/madhavjadoun/Leetcode_Solutions/tree/master/2733-neither-minimum-nor-maximum) |
@@ -160,4 +164,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0002-add-two-numbers](https://github.com/madhavjadoun/Leetcode_Solutions/tree/master/0002-add-two-numbers) |
+## Quicksort
+|  |
+| ------- |
+| [0976-largest-perimeter-triangle](https://github.com/madhavjadoun/Leetcode_Solutions/tree/master/0976-largest-perimeter-triangle) |
+## Polygons
+|  |
+| ------- |
+| [0976-largest-perimeter-triangle](https://github.com/madhavjadoun/Leetcode_Solutions/tree/master/0976-largest-perimeter-triangle) |
 <!---LeetCode Topics End-->
