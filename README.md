@@ -42,6 +42,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2928-distribute-candies-among-children-i](https://github.com/madhavjadoun/Leetcode_Solutions/tree/master/2928-distribute-candies-among-children-i) |
 | [3360-stone-removal-game](https://github.com/madhavjadoun/Leetcode_Solutions/tree/master/3360-stone-removal-game) |
 | [3663-find-the-least-frequent-digit](https://github.com/madhavjadoun/Leetcode_Solutions/tree/master/3663-find-the-least-frequent-digit) |
+| [3894-traffic-signal-color](https://github.com/madhavjadoun/Leetcode_Solutions/tree/master/3894-traffic-signal-color) |
 | [3908-valid-digit-number](https://github.com/madhavjadoun/Leetcode_Solutions/tree/master/3908-valid-digit-number) |
 ## Prefix Sum
 |  |
@@ -93,6 +94,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2299-strong-password-checker-ii](https://github.com/madhavjadoun/Leetcode_Solutions/tree/master/2299-strong-password-checker-ii) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/madhavjadoun/Leetcode_Solutions/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3884-first-matching-character-from-both-ends](https://github.com/madhavjadoun/Leetcode_Solutions/tree/master/3884-first-matching-character-from-both-ends) |
+| [3894-traffic-signal-color](https://github.com/madhavjadoun/Leetcode_Solutions/tree/master/3894-traffic-signal-color) |
 ## Database
 |  |
 | ------- |
@@ -118,6 +120,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2221-find-triangular-sum-of-an-array](https://github.com/madhavjadoun/Leetcode_Solutions/tree/master/2221-find-triangular-sum-of-an-array) |
 | [2460-apply-operations-to-an-array](https://github.com/madhavjadoun/Leetcode_Solutions/tree/master/2460-apply-operations-to-an-array) |
 | [3360-stone-removal-game](https://github.com/madhavjadoun/Leetcode_Solutions/tree/master/3360-stone-removal-game) |
+| [3894-traffic-signal-color](https://github.com/madhavjadoun/Leetcode_Solutions/tree/master/3894-traffic-signal-color) |
 ## Two Pointers
 |  |
 | ------- |
