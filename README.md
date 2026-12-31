@@ -21,6 +21,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2567-minimum-score-by-changing-two-elements](https://github.com/madhavjadoun/Leetcode_Solutions/tree/master/2567-minimum-score-by-changing-two-elements) |
 | [2733-neither-minimum-nor-maximum](https://github.com/madhavjadoun/Leetcode_Solutions/tree/master/2733-neither-minimum-nor-maximum) |
 | [2778-sum-of-squares-of-special-elements](https://github.com/madhavjadoun/Leetcode_Solutions/tree/master/2778-sum-of-squares-of-special-elements) |
+| [3512-minimum-operations-to-make-array-sum-divisible-by-k](https://github.com/madhavjadoun/Leetcode_Solutions/tree/master/3512-minimum-operations-to-make-array-sum-divisible-by-k) |
 | [3663-find-the-least-frequent-digit](https://github.com/madhavjadoun/Leetcode_Solutions/tree/master/3663-find-the-least-frequent-digit) |
 | [3872-longest-arithmetic-sequence-after-changing-at-most-one-element](https://github.com/madhavjadoun/Leetcode_Solutions/tree/master/3872-longest-arithmetic-sequence-after-changing-at-most-one-element) |
 ## Math
@@ -41,6 +42,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2729-check-if-the-number-is-fascinating](https://github.com/madhavjadoun/Leetcode_Solutions/tree/master/2729-check-if-the-number-is-fascinating) |
 | [2928-distribute-candies-among-children-i](https://github.com/madhavjadoun/Leetcode_Solutions/tree/master/2928-distribute-candies-among-children-i) |
 | [3360-stone-removal-game](https://github.com/madhavjadoun/Leetcode_Solutions/tree/master/3360-stone-removal-game) |
+| [3512-minimum-operations-to-make-array-sum-divisible-by-k](https://github.com/madhavjadoun/Leetcode_Solutions/tree/master/3512-minimum-operations-to-make-array-sum-divisible-by-k) |
 | [3663-find-the-least-frequent-digit](https://github.com/madhavjadoun/Leetcode_Solutions/tree/master/3663-find-the-least-frequent-digit) |
 | [3894-traffic-signal-color](https://github.com/madhavjadoun/Leetcode_Solutions/tree/master/3894-traffic-signal-color) |
 | [3908-valid-digit-number](https://github.com/madhavjadoun/Leetcode_Solutions/tree/master/3908-valid-digit-number) |
